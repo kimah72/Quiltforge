@@ -6,7 +6,7 @@ For this module I focused on building the relational database foundation of Quil
 
 My purpose in building this was twofold — to learn how relational databases work in a real application context, and to lay the groundwork for a full quilting app I intend to build out over time. Every table, every query, and every relationship in this database reflects a real quilting workflow.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/wYdSr4PR5XA)
 
 # Relational Database
 
