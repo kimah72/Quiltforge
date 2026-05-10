@@ -98,6 +98,7 @@ while True:
     elif option == '2':
         print('Fabric Calculator')
 
+    elif option == '3':
     # Block Catalog - displays pre-seeded quilt blocks.
         while True:
             print("""
